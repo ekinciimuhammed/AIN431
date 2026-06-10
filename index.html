@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIN431</title>
+<link rel="stylesheet" href="vendor/gfonts.css">
+<link rel="stylesheet" href="vendor/katex.min.css">
+<script src="vendor/marked.min.js"></script>
+<script src="vendor/purify.min.js"></script>
+<script src="vendor/katex.min.js"></script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-title"><span class="dot"></span>AIN431</div>
+      <div class="brand-sub">çalışma notları</div>
+    </div>
+    <nav id="course-tree"></nav>
+    <div class="side-foot">
+      <div class="foot-row">
+        <button class="icon-btn" id="theme-toggle" title="Tema değiştir">Kağıt</button>
+        <button class="icon-btn" id="read-dec" title="Yazıyı küçült">A−</button>
+        <button class="icon-btn" id="read-inc" title="Yazıyı büyüt">A+</button>
+      </div>
+    </div>
+  </aside>
+  <main id="main">
+    <header id="doc-header">
+      <button class="nav-btn" id="menu-btn" title="Menü">☰</button>
+      <div class="head-left">
+        <div id="crumb">Hoş geldin</div>
+        <div id="doc-title">Bir belge seç</div>
+      </div>
+      <div id="page-nav">
+        <button class="nav-btn" id="prev-btn" title="Önceki sayfa (←)">‹</button>
+        <div class="page-count"><span id="page-cur">–</span> <span id="page-total"></span></div>
+        <button class="nav-btn" id="next-btn" title="Sonraki sayfa (→)">›</button>
+        <button class="star-cur" id="star-cur" title="Bu sayfa yıldızlı mı">☆</button>
+        <button class="chip" id="star-filter" title="Sadece yıldızlı sayfalar">★ Yıldızlı</button>
+        <a class="pdf-dl" id="pdf-dl" download title="Orijinal PDF">PDF ↓</a>
+      </div>
+    </header>
+    <div id="main-body">
+      <div id="content">
+        <section id="slide-pane">
+          <figure id="slide-figure">
+            <img id="slide-img" alt="slayt">
+            <figcaption id="slide-cap"></figcaption>
+          </figure>
+          <div id="slide-empty">Slayt görseli yok.</div>
+        </section>
+        <section id="info-pane">
+          <div id="info-tabs"></div>
+          <div id="info-scroll"><div id="info-body"></div></div>
+        </section>
+      </div>
+      <div id="pagerail">
+        <span class="rail-label">Sayfalar</span>
+        <div id="rail-track"></div>
+      </div>
+    </div>
+    <div id="welcome">
+      <div class="wmark">✦</div>
+      <h2>AIN431</h2>
+      <p>Soldan bir ders ve belge seç — her slaytın anlatımı, soruları ve notları burada, formüllerle birlikte.</p>
+      <div class="hint"><span class="kbd">←</span> <span class="kbd">→</span> ile sayfa gez · <span class="kbd">★</span> ile yıldızlıları süz</div>
+    </div>
+  </main>
+</div>
+<div id="lightbox"><img id="lightbox-img" alt="slayt — büyük"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

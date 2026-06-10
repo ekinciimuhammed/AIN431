@@ -1,0 +1,28 @@
+ÇALIŞMA NOTLARI — Offline / Web Görüntüleyici
+==============================================
+
+A) BİLGİSAYARDA AÇMAK (offline)
+   index.html dosyasını çift tıkla (Chrome/Edge/Firefox).
+   İnternet, kurulum veya sunucu GEREKMEZ — her şey klasörün içinde.
+
+B) GITHUB PAGES'TE YAYINLAMAK (arkadaşlar linkten girsin)
+   1. GitHub'da yeni bir repo aç (public).
+   2. Bu klasörün İÇİNDEKİ her şeyi repoya yükle (index.html repo kökünde olmalı):
+        cd <bu-klasör>
+        git init
+        git add -A
+        git commit -m "calisma notlari"
+        git branch -M main
+        git remote add origin https://github.com/KULLANICI/REPO.git
+        git push -u origin main
+   3. Repo > Settings > Pages > "Branch: main / (root)" seç, Save.
+   4. 1-2 dakika sonra link hazır:  https://KULLANICI.github.io/REPO/
+   (Tüm yollar görelidir; alt-yol altında da sorunsuz çalışır. .nojekyll dahildir.)
+
+Ne var:
+- Soldan ders ve belge seç.
+- Her slaytın görseli + anlatımı + materyalleri (Sınav Soruları, Doğru/Yanlış…) + notlar.
+- ← → tuşlarıyla sayfa gez, ★ ile yıldızlıları filtrele.
+
+Not: Bu salt-okunur bir kopyadır; yeni anlatım/soru üretimi ve sohbet yoktur
+(onlar için ana uygulama + yapay zeka gerekir).
